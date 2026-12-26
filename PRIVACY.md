@@ -1,6 +1,6 @@
 # Flayer Privacy Policy
 
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 
 This privacy policy applies to the Flayer Android app.
 
@@ -32,7 +32,7 @@ The following data is stored locally in the app:
 - User profiles and profile-specific data.
 - On phones and tablets, the titles you are currently watching also appear in the app's launcher shortcuts and in the "Continue watching" home-screen widget if you add it.
 - On Android TV and Google TV, Flayer adds the movies and episodes you are watching and your saved movies and series to the system's "Continue watching" row: title, the provider's description, artwork, progress and a link back into Flayer (no stream addresses or credentials). The TV's home-screen app shows them; on Google TV that app is provided by Google and handles the row under Google's terms. Removing a title from the row keeps it out until you watch it again.
-- Diagnostics (Settings > Diagnostics): the reasons Android reports for recent app exits (for example a crash, a hang or a stop by the system for memory or CPU use, with the code locations of a hang), a crash summary limited to error types and code locations (no error messages), statistics of your last 20 playbacks (playback type, start time, buffering, dropped frames, video resolution, bitrate and codec, error code, optional HTTP response code on playback failure, number of chapters embedded in the file; no titles, chapter names, channel names or addresses), up to the last 20 Xtream account-check failure categories and optional HTTP response codes (no addresses, host names or credentials), basic device facts (model, Android version, memory, supported video decoders) and, on Android 16 and later, performance traces the system records when the app hangs or is stopped for excessive memory or CPU use. "Clear" there deletes everything the app stored; the exit history itself is kept by Android, and after "Clear" Flayer no longer shows the older entries.
+- Diagnostics (Settings > Diagnostics): the reasons Android reports for recent app exits (for example a crash, a hang or a stop by the system for memory or CPU use, with the code locations of a hang), a crash summary limited to error types and code locations (no error messages), statistics of your last 20 playbacks (playback type, start time, buffering, dropped frames, video resolution, bitrate and codec, error code, optional HTTP response code on playback failure, number of chapters embedded in the file; no titles, chapter names, channel names or addresses), up to the last 20 Xtream account-check failure categories and optional HTTP response codes (no addresses, host names or credentials), for the last 10 playlist refreshes how many titles changed (numbers only, no titles or addresses), basic device facts (model, Android version, memory, supported video decoders) and, on Android 16 and later, performance traces the system records when the app hangs or is stopped for excessive memory or CPU use. "Clear" there deletes everything the app stored; the exit history itself is kept by Android, and after "Clear" Flayer no longer shows the older entries.
 
 None of this data is sent to us.
 
@@ -96,7 +96,7 @@ For privacy questions, contact the app owner at the address listed under "Contro
 
 ## Datenschutzerklärung
 
-**Letzte Aktualisierung:** 2026-12-24
+**Letzte Aktualisierung:** 2026-12-25
 
 Diese Datenschutzerklärung gilt für die Android-App Flayer.
 
@@ -128,7 +128,7 @@ Folgende Daten werden lokal in der App gespeichert:
 - Nutzerprofile und profilspezifische Daten.
 - Auf Smartphones und Tablets erscheinen die Titel, die du gerade schaust, außerdem in den App-Verknüpfungen des Launchers und im Startbildschirm-Widget „Weiterschauen“, falls du es hinzufügst.
 - Auf Android TV und Google TV trägt Flayer die Filme und Folgen, die du gerade schaust, und deine gemerkten Filme und Serien in die Systemzeile „Weiter ansehen“ ein: Titel, die Beschreibung des Anbieters, Bild, Fortschritt und einen Link zurück in Flayer (keine Stream-Adressen oder Zugangsdaten). Angezeigt werden sie von der Startbildschirm-App des Fernsehers; auf Google TV stammt diese App von Google und verarbeitet die Zeile nach den Bedingungen von Google. Entfernst du einen Titel aus der Zeile, bleibt er draußen, bis du ihn wieder schaust.
-- Diagnose (Einstellungen > Diagnose): die von Android gemeldeten Gründe für die letzten App-Beendigungen (zum Beispiel ein Absturz, ein Hänger oder ein Beenden durch das System wegen Speicher- oder CPU-Nutzung, mit den Code-Stellen eines Hängers), eine Absturzzusammenfassung, die auf Fehlertypen und Code-Stellen beschränkt ist (keine Fehlermeldungen), Statistiken deiner letzten 20 Wiedergaben (Wiedergabeart, Startzeit, Puffern, ausgelassene Bilder, Videoauflösung, Bitrate und Codec, Fehlercode, optionaler HTTP-Statuscode bei Wiedergabefehlern, Zahl der in der Datei eingebetteten Kapitel; keine Titel, Kapitelnamen, Sendernamen oder Adressen), bis zu 20 letzte Fehlerkategorien bei Xtream-Kontoabfragen einschließlich optionalem HTTP-Statuscode (keine Adressen, Hostnamen oder Zugangsdaten), grundlegende Geräteangaben (Modell, Android-Version, Speicher, unterstützte Videodecoder) und ab Android 16 Leistungsaufzeichnungen, die das System erstellt, wenn die App hängt oder wegen übermäßiger Speicher- oder CPU-Nutzung beendet wird. „Löschen“ dort entfernt alles, was die App gespeichert hat; den Beendigungsverlauf selbst führt Android, und nach „Löschen“ zeigt Flayer die älteren Einträge nicht mehr an.
+- Diagnose (Einstellungen > Diagnose): die von Android gemeldeten Gründe für die letzten App-Beendigungen (zum Beispiel ein Absturz, ein Hänger oder ein Beenden durch das System wegen Speicher- oder CPU-Nutzung, mit den Code-Stellen eines Hängers), eine Absturzzusammenfassung, die auf Fehlertypen und Code-Stellen beschränkt ist (keine Fehlermeldungen), Statistiken deiner letzten 20 Wiedergaben (Wiedergabeart, Startzeit, Puffern, ausgelassene Bilder, Videoauflösung, Bitrate und Codec, Fehlercode, optionaler HTTP-Statuscode bei Wiedergabefehlern, Zahl der in der Datei eingebetteten Kapitel; keine Titel, Kapitelnamen, Sendernamen oder Adressen), bis zu 20 letzte Fehlerkategorien bei Xtream-Kontoabfragen einschließlich optionalem HTTP-Statuscode (keine Adressen, Hostnamen oder Zugangsdaten), für die letzten 10 Aktualisierungen einer Playlist, wie viele Titel sich geändert haben (nur Zahlen, keine Titel oder Adressen), grundlegende Geräteangaben (Modell, Android-Version, Speicher, unterstützte Videodecoder) und ab Android 16 Leistungsaufzeichnungen, die das System erstellt, wenn die App hängt oder wegen übermäßiger Speicher- oder CPU-Nutzung beendet wird. „Löschen“ dort entfernt alles, was die App gespeichert hat; den Beendigungsverlauf selbst führt Android, und nach „Löschen“ zeigt Flayer die älteren Einträge nicht mehr an.
 
 Keine dieser Daten werden an uns gesendet.
 
