@@ -1,6 +1,6 @@
 # Flayer Privacy Policy
 
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-27
 
 This privacy policy applies to the Flayer Android app.
 
@@ -31,6 +31,7 @@ The following data is stored locally in the app:
 - TMDB artwork and metadata cache. TMDB database records expire after 150 days. After startup, the app also clears the shared memory/disk image cache when its persisted last-clear timestamp is unknown or older than 150 days. "Delete TMDB data" in Settings clears TMDB records and the shared image cache, including provider images. Images and metadata may be fetched again on demand.
 - User profiles and profile-specific data.
 - On phones and tablets, the titles you are currently watching also appear in the app's launcher shortcuts and in the "Continue watching" home-screen widget if you add it.
+- Backup restore: when you restore a backup file, Flayer keeps a private copy of its content (profile names, watchlist and history entries, hidden categories, playlist titles and server names) until each playlist has been added. The entries of a playlist are removed from the copy once they are used, and "Do not wait any longer" removes the waiting ones. What remains then is the list of playlists with their titles and how many entries were found. The copy is deleted at the first app start more than 30 days after the restore, and by "Delete all local data". Android never backs it up or transfers it to another device.
 - On Android TV and Google TV, Flayer adds the movies and episodes you are watching and your saved movies and series to the system's "Continue watching" row: title, the provider's description, artwork, progress and a link back into Flayer (no stream addresses or credentials). The TV's home-screen app shows them; on Google TV that app is provided by Google and handles the row under Google's terms. Removing a title from the row keeps it out until you watch it again.
 - Diagnostics (Settings > Diagnostics): the reasons Android reports for recent app exits (for example a crash, a hang or a stop by the system for memory or CPU use, with the code locations of a hang), a crash summary limited to error types and code locations (no error messages), statistics of your last 20 playbacks (playback type, start time, buffering, dropped frames, video resolution, bitrate and codec, error code, optional HTTP response code on playback failure, number of chapters embedded in the file; no titles, chapter names, channel names or addresses), up to the last 20 Xtream account-check failure categories and optional HTTP response codes (no addresses, host names or credentials), for the last 10 playlist refreshes how many titles changed (numbers only, no titles or addresses), basic device facts (model, Android version, memory, supported video decoders) and, on Android 16 and later, performance traces the system records when the app hangs or is stopped for excessive memory or CPU use. "Clear" there deletes everything the app stored; the exit history itself is kept by Android, and after "Clear" Flayer no longer shows the older entries.
 
@@ -51,6 +52,9 @@ Your device may send data to third parties only as part of using the app:
 
 - **Experimental assistant access:** When enabled on a supported device, authorized Android assistants can request catalogue searches and playback actions using your active Flayer profile and playlist. Flayer shares only relevant titles, content types, local identifiers and action results. It does not share provider credentials, stream addresses, HTTP headers or your complete viewing history. The assistant may process your request and returned information using its own online services and privacy policy. Disabling access prevents new requests and invalidates pending Flayer assistant actions.
 
+- **A backup file you save yourself (phones and tablets):** only when you choose "Save backup", Flayer writes one file to the place you pick, which may be a cloud storage app. It holds profile names, watchlist and watch history with titles, categories, positions and times, hidden categories, selected settings (including your own title patterns), playlist titles and the server name and port of your Xtream provider. It holds no user name, password or stream address. It is not encrypted, so anyone who can read it can see what you watched and which provider you use. "Delete all local data" and uninstalling Flayer do not delete files you saved.
+- **The same backup file through the TV's web page:** a TV has no file dialog, so the page that the TV shows as a QR code also sends and receives this file. It can only be downloaded while the backup dialog is open on the TV, and it can be uploaded while that dialog or the first-start page is shown. Both need the key that is part of the link on the TV. The file travels unencrypted through your home network. An uploaded file changes nothing until you confirm it on the TV. The page sends nothing to the internet.
+
 - **A diagnostics report you choose to share:** only when you tap "Share report" in Settings > Diagnostics and pick an app (for example email) the report text goes to that app and to whoever you send it. Addresses, IP addresses, host names and login data are removed from it before it is shown or shared. System performance traces are never included.
 
 The app never shares your provider credentials with TMDB or GitHub.
@@ -64,7 +68,7 @@ The app permits `http://` provider URLs because some IPTV providers still requir
 The app requests the following permissions and explains why at runtime where required:
 
 - `INTERNET` and `ACCESS_NETWORK_STATE` — required to fetch playlists, EPG and artwork.
-- `ACCESS_LOCAL_NETWORK` (Android 17+) — required for the TV web-setup server so a phone on the same network can add a playlist to the TV app, and on phones to pass MPEG-TS streams to a Cast device (asked when you first cast such a stream), and to reach a playlist server in your own network.
+- `ACCESS_LOCAL_NETWORK` (Android 17+) — required for the TV web-setup server so a phone on the same network can add a playlist to the TV app or send and receive a backup file, and on phones to pass MPEG-TS streams to a Cast device (asked when you first cast such a stream), and to reach a playlist server in your own network.
 - `WAKE_LOCK` — keeps the phone's Wi-Fi and processor awake while it passes a stream to a Cast device, also with the screen off.
 - `FOREGROUND_SERVICE` / `FOREGROUND_SERVICE_DATA_SYNC` — required so WorkManager can import or refresh playlists and sync EPG in the background.
 - `POST_NOTIFICATIONS` — required to show progress for background import / sync operations and the programme reminders you set.
@@ -96,7 +100,7 @@ For privacy questions, contact the app owner at the address listed under "Contro
 
 ## Datenschutzerklärung
 
-**Letzte Aktualisierung:** 2026-12-25
+**Letzte Aktualisierung:** 2026-12-27
 
 Diese Datenschutzerklärung gilt für die Android-App Flayer.
 
@@ -127,6 +131,7 @@ Folgende Daten werden lokal in der App gespeichert:
 - TMDB-Bilder- und Metadaten-Cache. TMDB-Datenbankeinträge verfallen nach 150 Tagen. Nach dem Start leert die App auch den gemeinsamen Bilder-Cache im Arbeitsspeicher und auf dem Datenträger, wenn der gespeicherte Zeitpunkt der letzten Leerung unbekannt oder älter als 150 Tage ist. „TMDB-Daten löschen“ entfernt TMDB-Einträge und den gemeinsamen Bilder-Cache einschließlich Anbieterbildern. Bilder und Metadaten werden bei Bedarf erneut geladen.
 - Nutzerprofile und profilspezifische Daten.
 - Auf Smartphones und Tablets erscheinen die Titel, die du gerade schaust, außerdem in den App-Verknüpfungen des Launchers und im Startbildschirm-Widget „Weiterschauen“, falls du es hinzufügst.
+- Wiederherstellung einer Sicherung: Wenn du eine Sicherungsdatei wiederherstellst, behält Flayer eine private Kopie ihres Inhalts (Profilnamen, Einträge der Merkliste und des Verlaufs, ausgeblendete Kategorien, Playlist-Titel und Servernamen), bis die jeweilige Playlist hinzugefügt ist. Die Einträge einer Playlist werden aus der Kopie entfernt, sobald sie übernommen sind, und „Nicht länger warten“ entfernt die wartenden. Übrig bleibt dann die Liste der Playlists mit ihren Titeln und der Zahl der gefundenen Einträge. Die Kopie wird beim ersten App-Start mehr als 30 Tage nach der Wiederherstellung gelöscht und durch „Alle lokalen Daten löschen“. Android sichert sie nicht und überträgt sie nicht auf ein anderes Gerät.
 - Auf Android TV und Google TV trägt Flayer die Filme und Folgen, die du gerade schaust, und deine gemerkten Filme und Serien in die Systemzeile „Weiter ansehen“ ein: Titel, die Beschreibung des Anbieters, Bild, Fortschritt und einen Link zurück in Flayer (keine Stream-Adressen oder Zugangsdaten). Angezeigt werden sie von der Startbildschirm-App des Fernsehers; auf Google TV stammt diese App von Google und verarbeitet die Zeile nach den Bedingungen von Google. Entfernst du einen Titel aus der Zeile, bleibt er draußen, bis du ihn wieder schaust.
 - Diagnose (Einstellungen > Diagnose): die von Android gemeldeten Gründe für die letzten App-Beendigungen (zum Beispiel ein Absturz, ein Hänger oder ein Beenden durch das System wegen Speicher- oder CPU-Nutzung, mit den Code-Stellen eines Hängers), eine Absturzzusammenfassung, die auf Fehlertypen und Code-Stellen beschränkt ist (keine Fehlermeldungen), Statistiken deiner letzten 20 Wiedergaben (Wiedergabeart, Startzeit, Puffern, ausgelassene Bilder, Videoauflösung, Bitrate und Codec, Fehlercode, optionaler HTTP-Statuscode bei Wiedergabefehlern, Zahl der in der Datei eingebetteten Kapitel; keine Titel, Kapitelnamen, Sendernamen oder Adressen), bis zu 20 letzte Fehlerkategorien bei Xtream-Kontoabfragen einschließlich optionalem HTTP-Statuscode (keine Adressen, Hostnamen oder Zugangsdaten), für die letzten 10 Aktualisierungen einer Playlist, wie viele Titel sich geändert haben (nur Zahlen, keine Titel oder Adressen), grundlegende Geräteangaben (Modell, Android-Version, Speicher, unterstützte Videodecoder) und ab Android 16 Leistungsaufzeichnungen, die das System erstellt, wenn die App hängt oder wegen übermäßiger Speicher- oder CPU-Nutzung beendet wird. „Löschen“ dort entfernt alles, was die App gespeichert hat; den Beendigungsverlauf selbst führt Android, und nach „Löschen“ zeigt Flayer die älteren Einträge nicht mehr an.
 
@@ -149,6 +154,9 @@ Dein Gerät kann Daten nur in folgenden Fällen an Dritte senden:
 
 Die App teilt deine Anbieter-Zugangsdaten niemals mit TMDB oder GitHub.
 
+- **Eine Sicherungsdatei, die du selbst speicherst (Smartphones und Tablets):** Nur wenn du „Sicherung speichern“ wählst, schreibt Flayer eine Datei an den von dir gewählten Ort, der auch eine Cloudspeicher-App sein kann. Sie enthält Profilnamen, Merkliste und Wiedergabeverlauf mit Titeln, Kategorien, Positionen und Zeitpunkten, ausgeblendete Kategorien, ausgewählte Einstellungen (einschließlich deiner eigenen Titelmuster), Playlist-Titel sowie Servername und Port deines Xtream-Anbieters. Sie enthält keinen Benutzernamen, kein Passwort und keine Stream-Adresse. Sie ist nicht verschlüsselt: Wer sie lesen kann, sieht, was du gesehen hast und welchen Anbieter du nutzt. „Alle lokalen Daten löschen“ und die Deinstallation von Flayer löschen von dir gespeicherte Dateien nicht.
+- **Dieselbe Sicherungsdatei über die Webseite des Fernsehers:** Ein Fernseher hat keine Dateiauswahl. Deshalb sendet und empfängt die Seite, die der Fernseher als QR-Code zeigt, auch diese Datei. Herunterladen lässt sie sich nur, solange der Dialog „Sicherung“ auf dem Fernseher geöffnet ist. Hochladen lässt sie sich, solange dieser Dialog oder die Seite beim ersten Start angezeigt wird. Beides braucht den Schlüssel, der Teil des Links auf dem Fernseher ist. Die Datei geht unverschlüsselt durch dein Heimnetz. Eine hochgeladene Datei ändert nichts, bevor du sie am Fernseher bestätigst. Die Seite sendet nichts ins Internet.
+
 ## HTTPS und unverschlüsselte Anbieter
 
 Die App erlaubt `http://`-Anbieter-URLs, weil einige IPTV-Anbieter weiterhin unverschlüsseltes HTTP erfordern. Wenn du eine `http://`-Anbieter-URL eingibst, zeigt die App eine Warnung an, dass die Verbindung unverschlüsselt ist und dein Anbieter-Login sowie deine Streams im selben Netzwerk mitgelesen werden können. Leitet eine `https://`-Wiedergabeliste einen Stream auf unverschlüsseltes `http://` um, blendet der Player in der Steuerleiste ein Hinweis-Abzeichen ein und die Einstellungen merken sich lokal pro betroffener Playlist-ID lediglich ein Warnkennzeichen (niemals eine Stream-Adresse), bis die Wiedergabeliste gelöscht wird.
@@ -158,7 +166,7 @@ Die App erlaubt `http://`-Anbieter-URLs, weil einige IPTV-Anbieter weiterhin unv
 Die App fordert folgende Berechtigungen an und erklärt diese bei Bedarf zur Laufzeit:
 
 - `INTERNET` und `ACCESS_NETWORK_STATE` — erforderlich, um Playlists, EPG und Bilder abzurufen.
-- `ACCESS_LOCAL_NETWORK` (Android 17+) — erforderlich für den TV-Web-Einrichtungsserver, damit ein Telefon im selben Netzwerk eine Playlist zur TV-App hinzufügen kann, und auf Smartphones, um MPEG-TS-Streams an ein Cast-Gerät weiterzureichen (Abfrage beim ersten Übertragen eines solchen Streams), und um einen Playlist-Server in deinem eigenen Netzwerk zu erreichen.
+- `ACCESS_LOCAL_NETWORK` (Android 17+) — erforderlich für den TV-Web-Einrichtungsserver, damit ein Telefon im selben Netzwerk eine Playlist zur TV-App hinzufügen oder eine Sicherungsdatei senden und empfangen kann, und auf Smartphones, um MPEG-TS-Streams an ein Cast-Gerät weiterzureichen (Abfrage beim ersten Übertragen eines solchen Streams), und um einen Playlist-Server in deinem eigenen Netzwerk zu erreichen.
 - `WAKE_LOCK` — hält WLAN und Prozessor des Telefons wach, während es einen Stream an ein Cast-Gerät weiterreicht, auch bei ausgeschaltetem Bildschirm.
 - `FOREGROUND_SERVICE` / `FOREGROUND_SERVICE_DATA_SYNC` — erforderlich, damit WorkManager Playlists im Hintergrund importieren / aktualisieren und EPG synchronisieren kann.
 - `POST_NOTIFICATIONS` — erforderlich, um Fortschrittsanzeigen für Hintergrund-Importe / -Synchronisationen und die von dir gesetzten Sendungserinnerungen anzuzeigen.
